@@ -4,7 +4,7 @@ COVID-19 daily report dashboard of all cases worldwide
 [Preview](https://covid-19-two-blush.now.sh/)
 
 <div align="center">
-	<br> <img src="/public/static/corona-mask.png" width="80px"> <br> <hr>
+	<br> <img src="https://raw.githubusercontent.com/AlaeddineMessadi/COVID-19-REPORT-DASHBOARD/master/public/static/corona-mask.png" width="80px"> <br> <hr>
 </div>
 
 
